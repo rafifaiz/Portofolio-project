@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | Rafi - Offensive Security</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    </head>
+<body>
+    <header class="main-header">
+        <nav class="container">
+            <div class="menu-toggle">☰</div>
+            <div class="main-nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li> 
+                    <li><a href="works.html">Works</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="grid-hero">
+            <div class="hero-content">
+                <h1>Hi, I am Rafi,<br>Offensive Security</h1>
+                <p>I am role Offensive Security | Bug Hunter | Applying problem 
+                solving skills from experience as a troubleshooter at STO Telkom.</p>
+                <a href="#" class="btn-primary">Download Resume</a>
+            </div>
+            <div class="hero-image">
+                <img src="assets/img/Rapi.jpg" alt="Rafi profile" Profile">
+            </div>
+        </section>
+
+        <section class="recent-posts-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Recent posts</h2>
+                    <a href="blog.html" class="view-all">View all</a>
+                </div>
+                
+                <div class="grid-recent-posts">
+                    <article class="post-card">
+                        <h3>5 Tips Praktis Mengamankan Akun Online</h3>
+                        <p class="post-meta">20 Mei 2025 | Keamanan, Cyber</p>
+                        <p>Meningkatkan keamanan digital itu penting. Pelajari lima langkah mudah untuk melindungi data dan akun Anda dari ancaman peretasan yang umum terjadi.</p>
+                    </article>
+                    
+                    <article class="post-card">
+                        <h3>Memahami Serangan Phishing dan Cara Menghindarinya</h3>
+                        <p class="post-meta">10 Mei 2025 | Edukasi, Security</p>
+                        <p>Phishing adalah ancaman utama. Artikel ini menjelaskan cara kerja serangan Phishing, jenis-jenisnya, dan bagaimana Anda bisa menjadi pengguna internet yang lebih waspada.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="featured-works-section">
+            <h2>Karya Unggulan</h2>
+
+            <article class="grid-work-item">
+                <div class="work-thumbnail">
+                    <img src="assets/img/tools finalsql.png" alt="Tools SQL Injection Final">
+                </div>
+                <div class="work-details">
+                    <a href="single-blog.html"><h3>FinalSQL: Hybrid SQL Automation Tool</h3></a>
+                    <p class="work-meta"><span>2025</span> PenTest, SQL Injection</p>
+                    <p>Membuat tools otomatisasi hibrida untuk menguji kerentanan SQL Injection. Dikembangkan dalam Python, fokus pada kecepatan dan akurasi *scanning* pada berbagai jenis aplikasi web.</p>
+                </div>
+            </article>
+
+            <article class="grid-work-item">
+                <div class="work-thumbnail">
+                    <img src="assets/img/tools osint.png" alt="OSINT Tool">
+                </div>
+                <div class="work-details">
+                    <a href="#"><h3>Mister L's OSINT Reconnaissance Tool</h3></a>
+                    <p class="work-meta"><span>2025</span> OSINT, Information Gathering</p>
+                    <p>Proyek pembuatan alat Open Source Intelligence (OSINT) v3.0 untuk mengumpulkan dan menganalisis informasi publik, termasuk pencarian username pada 25+ platform medsos/web.</p>
+                </div>
+            </article>
+            
+            <article class="grid-work-item">
+                <div class="work-thumbnail">
+                    <img src="assets/img/tools dark fantasy.png" alt="Dark Fantasy Pentest Tools">
+                </div>
+                <div class="work-details">
+                    <a href="#"><h3>Dark Fantasy Network Scanning</h3></a>
+                    <p class="work-meta"><span>2025</span> Network Security, Scanning</p>
+                    <p>Serangkaian alat yg saya buat untuk penetration testing yang berfokus pada pengujian jaringan, 
+                        termasuk Port Scanning , Banner Grabbing , dan Website Directory Buster untuk analisis keamanan.</p>
+                </div>
+            </article>
+            
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="social-icons">
+            <a href="https://www.tiktok.com/@leorapii" target="_blank" rel="noopener noreferrer" aria-label="Kunjungi Profil TikTok"><i class="fab fa-tiktok"></i></a>
+            
+            <a href="https://www.instagram.com/rapmalta_/" target="_blank" rel="noopener noreferrer" aria-label="Kunjungi Profil Instagram"><i class="fab fa-instagram"></i></a>
+            
+            <a href="https://github.com/rafifaiz/rafifaiz" target="_blank" rel="noopener noreferrer" aria-label="Kunjungi Profil GitHub"><i class="fab fa-github"></i></a>
+            
+            <a href="https://www.linkedin.com/in/rafi-faiz-amalta-b15064346/" target="_blank" rel="noopener noreferrer" aria-label="Kunjungi Profil LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+        <p>Copyright ©2025 All rights reserved</p>
+    </footer>
+
+    <script>
+        // Mendapatkan elemen tombol toggle dan menu
+        const menuToggle = document.querySelector('.menu-toggle');
+        const mainNav = document.querySelector('.main-nav');
+
+        // Menambahkan event listener saat tombol diklik
+        menuToggle.addEventListener('click', () => {
+            // Menambahkan/Menghapus class 'active' pada menu
+            mainNav.classList.toggle('active');
+        });
+    </script>
+</body>
+</html>

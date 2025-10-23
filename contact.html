@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Hubungi Saya</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    </head>
+<body>
+    <header class="main-header">
+        <nav class="container">
+            <div class="menu-toggle">☰</div>
+            <div class="main-nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li> 
+                    <li><a href="works.html">Works</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container single-page">
+        <h1>Hubungi Saya</h1>
+        <section class="contact-area">
+            <div class="contact-details">
+                <p>Tertarik untuk berkolaborasi atau ingin bertanya? Jangan ragu untuk klik tombol di bawah ini dan sampaikan ide brilian Anda!</p>
+                <a href="mailto:leorapi219@gmail.com" class="btn-primary contact-button">Kirim Email Sekarang!</a>
+            </div>
+            
+            <div class="animated-pet">
+                <img src="assets/img/caracter.fox.jpeg" alt="Rubah animasi lucu">
+                <span class="speech-bubble">Ayo klik Ngab!</span>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="social-icons">
+            <a href="https://www.tiktok.com/@leorapii" target="_blank" rel="noopener noreferrer" aria-label="Kunjungi Profil TikTok"><i class="fab fa-tiktok"></i></a>
+            
+            <a href="https://www.instagram.com/rapmalta_/" target="_blank" rel="noopener noreferrer" aria-label="Kunjungi Profil Instagram"><i class="fab fa-instagram"></i></a>
+            
+            <a href="https://github.com/rafifaiz/rafifaiz" target="_blank" rel="noopener noreferrer" aria-label="Kunjungi Profil GitHub"><i class="fab fa-github"></i></a>
+            
+            <a href="https://www.linkedin.com/in/rafi-faiz-amalta-b15064346/" target="_blank" rel="noopener noreferrer" aria-label="Kunjungi Profil LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+        <p>Copyright ©2025 All rights reserved</p>
+    </footer>
+
+    <script>
+        const menuToggle = document.querySelector('.menu-toggle');
+        const mainNav = document.querySelector('.main-nav');
+        menuToggle.addEventListener('click', () => {
+            mainNav.classList.toggle('active');
+        });
+    </script>
+</body>
+</html>

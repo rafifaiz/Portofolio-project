@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Works | Portofolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+    <header class="main-header">
+        <nav class="container">
+            <div class="menu-toggle">☰</div>
+            <div class="main-nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li> 
+                    <li><a href="works.html">Works</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container works-page-list">
+    <h1>Work</h1>
+    
+    <article class="grid-work-item">
+        <div class="work-thumbnail">
+            <img src="assets/img/metasploit.png" alt="Nmap & Metasploit Integration">
+        </div>
+        <div class="work-details">
+            <a href="#"><h3>Network Reconnaissance & Exploit (Nmap & Metasploit)</h3></a>
+            <p class="work-meta"><span>2025</span> PenTest, Scanning</p>
+            <p>Studi kasus uji penetrasi jaringan menggunakan Nmap untuk pemetaan port dan Metasploit Framework untuk pengujian eksploitasi kerentanan yang teridentifikasi.</p>
+        </div>
+    </article>
+
+    <article class="grid-work-item">
+        <div class="work-thumbnail">
+            <img src="assets/img/burpsuite.jpg" alt="Burp Suite Web App Testing">
+        </div>
+        <div class="work-details">
+            <a href="#"><h3>Web Application Security Testing (Burp Suite)</h3></a>
+            <p class="work-meta"><span>2025</span> WebApp, Proxy</p>
+            <p>Penggunaan Burp Suite sebagai proxy untuk mencegat, memanipulasi, dan menganalisis lalu lintas HTTP/S dalam rangka mencari kerentanan pada aplikasi web.</p>
+        </div>
+    </article>
+    
+    <article class="grid-work-item">
+        <div class="work-thumbnail">
+            <img src="assets/img/hydra.jpg" alt="Password Cracking Tools">
+        </div>
+        <div class="work-details">
+            <a href="#"><h3>Password Cracking & Brute Force (Hydra & John the Ripper)</h3></a>
+            <p class="work-meta"><span>2025</span> Password, Cracking</p>
+            <p>Pengujian kekuatan kata sandi dan layanan autentikasi menggunakan Hydra untuk brute force protokol jaringan dan John the Ripper untuk *cracking* *hash* lokal.</p>
+        </div>
+    </article>
+    
+    <article class="grid-work-item">
+        <div class="work-thumbnail">
+            <img src="assets/img/nmap.jpg" alt="Nmap & Metasploit Integration">
+        </div>
+        <div class="work-details">
+            <a href="single-blog.html"><h3>Network Scanning dan Exploit (Nmap & Metasploit)</h3></a>
+            <p class="work-meta"><span>2025</span> PenTest, Scanning</p>
+            <p>Studi kasus uji penetrasi jaringan menggunakan Nmap untuk pemetaan port dan layanan, dan integrasi dengan Metasploit Framework untuk pengujian eksploitasi kerentanan.</p>
+        </div>
+    </article>
+
+    <article class="grid-work-item">
+        <div class="work-thumbnail">
+            <img src="assets/img/tools john the ripper.png" alt="John the Ripper Password Cracking">
+        </div>
+        <div class="work-details">
+            <a href="#"><h3>Password Hash Cracking (John the Ripper)</h3></a>
+            <p class="work-meta"><span>2025</span> Cracking, Forensik</p>
+            <p>Pengujian kekuatan dan pemulihan kata sandi dengan John the Ripper. Fokus pada teknik wordlist dan brute force untuk memecahkan hash kriptografi yang kompleks.</p>
+        </div>
+    </article>
+    
+</main>
+
+    <footer class="main-footer">
+        <div class="social-icons">
+            <a href="https://www.tiktok.com/@leorapii" target="_blank" rel="noopener noreferrer" aria-label="Kunjungi Profil TikTok"><i class="fab fa-tiktok"></i></a>
+            
+            <a href="https://www.instagram.com/rapmalta_/" target="_blank" rel="noopener noreferrer" aria-label="Kunjungi Profil Instagram"><i class="fab fa-instagram"></i></a>
+            
+            <a href="https://github.com/rafifaiz/rafifaiz" target="_blank" rel="noopener noreferrer" aria-label="Kunjungi Profil GitHub"><i class="fab fa-github"></i></a>
+            
+            <a href="https://www.linkedin.com/in/rafi-faiz-amalta-b15064346/" target="_blank" rel="noopener noreferrer" aria-label="Kunjungi Profil LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+        <p>Copyright ©2025 All rights reserved</p>
+    </footer>
+
+    <script>
+        // Mendapatkan elemen tombol toggle dan menu
+        const menuToggle = document.querySelector('.menu-toggle');
+        const mainNav = document.querySelector('.main-nav');
+
+        // Menambahkan event listener saat tombol diklik
+        menuToggle.addEventListener('click', () => {
+            // Menambahkan/Menghapus class 'active' pada menu
+            mainNav.classList.toggle('active');
+        });
+    </script>
+</body>
+</html>
